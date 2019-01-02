@@ -1,7 +1,6 @@
-
 This framework is developed in Java and uses both awesomeness in Kiwi Selenium Framework and Raccoon Rest Assured Framework done in Java. Both frameworks used hand in hand to bring the best of web UI and web services test automation as one. 
 Usage
-======
+****======****
 * Any one can Jump Start test automation with Viper by cloning the project. 
 * After cloning and open it using a Java IDE like eclipse.
 * Next right click on the project folder and then do a maven update. All the maven dependencies used in the project will get updated here. 
