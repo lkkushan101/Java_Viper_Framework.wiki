@@ -26,3 +26,4 @@ The test automation framework has the following benefits
 14. Reusable request objects for Get/Post/Put and Delete
 15. Allure test reporting 
 16. JSON data driven test support 
+17. Automated security scanning
